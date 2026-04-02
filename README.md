@@ -23,7 +23,7 @@ Production-ready NestJS authentication boilerplate with JWT access/refresh token
 ### With Docker (recommended)
 
 ```bash
-git clone https://github.com/DevSachii/nestjs-auth-starter.git
+git clone https://github.com/Sachini066/nestjs-auth-starter.git
 cd nestjs-auth-starter
 cp .env.example .env
 docker compose up -d
@@ -36,7 +36,7 @@ The API will be available at `http://localhost:3000/docs`
 ```bash
 # Prerequisites: Node.js 20+, PostgreSQL running locally
 
-git clone https://github.com/DevSachii/nestjs-auth-starter.git
+git clone https://github.com/Sachini066/nestjs-auth-starter.git
 cd nestjs-auth-starter
 npm install
 cp .env.example .env    # Edit with your DB credentials
